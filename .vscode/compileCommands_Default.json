@@ -1,0 +1,674 @@
+[
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\TheSwordOfAutumn.Build.cs",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\TheSwordOfAutumn.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\TheSwordOfAutumn.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\TheSwordOfAutumnCharacter.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\TheSwordOfAutumnCharacter.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\TheSwordOfAutumnGameMode.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\TheSwordOfAutumnGameMode.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\TheSwordOfAutumnPlayerController.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\TheSwordOfAutumnPlayerController.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\AI\\CombatAIController.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\AI\\CombatAIController.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\AI\\CombatEnemy.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\AI\\CombatEnemy.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\AI\\CombatEnemySpawner.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\AI\\CombatEnemySpawner.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\AI\\CombatStateTreeUtility.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\AI\\CombatStateTreeUtility.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\AI\\EnvQueryContext_Player.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\AI\\EnvQueryContext_Player.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\AnimNotify_CheckChargedAttack.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\AnimNotify_CheckChargedAttack.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\AnimNotify_CheckCombo.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\AnimNotify_CheckCombo.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\AnimNotify_DoAttackTrace.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\AnimNotify_DoAttackTrace.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\CombatActivatable.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\CombatActivatable.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\CombatActivationVolume.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\CombatActivationVolume.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\CombatAttacker.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\CombatAttacker.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\CombatCharacter.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\CombatCharacter.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\CombatCheckpointVolume.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\CombatCheckpointVolume.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\CombatDamageable.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\CombatDamageable.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\CombatDamageableBox.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\CombatDamageableBox.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\CombatDummy.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\CombatDummy.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\CombatGameMode.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\CombatGameMode.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\CombatLavaFloor.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\CombatLavaFloor.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\CombatLifeBar.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\CombatLifeBar.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\CombatPlayerController.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Combat\\CombatPlayerController.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Platforming\\AnimNotify_EndDash.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Platforming\\AnimNotify_EndDash.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Platforming\\PlatformingCharacter.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Platforming\\PlatformingCharacter.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Platforming\\PlatformingGameMode.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Platforming\\PlatformingGameMode.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Platforming\\PlatformingPlayerController.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_Platforming\\PlatformingPlayerController.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_SideScrolling\\AI\\SideScrollingAIController.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_SideScrolling\\AI\\SideScrollingAIController.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_SideScrolling\\AI\\SideScrollingNPC.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_SideScrolling\\AI\\SideScrollingNPC.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_SideScrolling\\AI\\SideScrollingStateTreeUtility.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_SideScrolling\\AI\\SideScrollingStateTreeUtility.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_SideScrolling\\Gameplay\\SideScrollingJumpPad.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_SideScrolling\\Gameplay\\SideScrollingJumpPad.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_SideScrolling\\Gameplay\\SideScrollingMovingPlatform.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_SideScrolling\\Gameplay\\SideScrollingMovingPlatform.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_SideScrolling\\Gameplay\\SideScrollingPickup.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_SideScrolling\\Gameplay\\SideScrollingPickup.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_SideScrolling\\Gameplay\\SideScrollingSoftPlatform.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_SideScrolling\\Gameplay\\SideScrollingSoftPlatform.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_SideScrolling\\SideScrollingCPP.Build.cs",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_SideScrolling\\SideScrollingCameraManager.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_SideScrolling\\SideScrollingCameraManager.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_SideScrolling\\SideScrollingCharacter.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_SideScrolling\\SideScrollingCharacter.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_SideScrolling\\SideScrollingGameMode.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_SideScrolling\\SideScrollingGameMode.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_SideScrolling\\SideScrollingInteractable.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_SideScrolling\\SideScrollingInteractable.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_SideScrolling\\SideScrollingPlayerController.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_SideScrolling\\SideScrollingPlayerController.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_SideScrolling\\SideScrollingUI.cpp",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	},
+	{
+		"file": "F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\Source\\TheSwordOfAutumn\\Variant_SideScrolling\\SideScrollingUI.h",
+		"arguments": [
+			"C:\\Program Files\\Microsoft Visual Studio\\2022\\Community\\VC\\Tools\\MSVC\\14.41.34120\\bin\\Hostx64\\x64\\cl.exe",
+			"@F:\\unreal 5.5 projects\\projects\\TheSwordOfAutumn\\.vscode\\compileCommands_Default\\TheSwordOfAutumn.1.rsp"
+		],
+		"directory": "F:\\unreal engine 5.6.0\\UE_5.6\\Engine\\Source"
+	}
+]
